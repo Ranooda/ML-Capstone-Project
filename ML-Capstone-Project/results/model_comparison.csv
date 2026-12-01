@@ -1,0 +1,4 @@
+Model,MSE,RMSE,R2 Score,Accuracy,Number of Clusters,Silhouette Score,Inertia
+Linear Regression,4908290571.346432,70059.19333925014,0.6254382675296266,,,,
+Decision Tree,,,,0.8146802325581395,,,
+K-Means,,,,,2.0,0.40243677921316234,135183.47292972408
